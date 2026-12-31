@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>NOVA MART | Smart Shopping</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container d-flex justify-content-between flex-wrap">
+    <span>Welcome to NOVA MART | Smart Shopping, Better Living</span>
+    <span>Customer Support: +92 300 0000000</span>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg main-navbar">
+  <div class="container">
+
+    <a class="brand" href="#home">NOVA<span>MART.</span></a>
+
+    <button class="navbar-toggler" type="button"
+      data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#shop">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#wishlist" class="nav-icon">
+          <i class="bi bi-heart"></i>
+          <span id="wishlist-count" class="count-badge">0</span>
+        </a>
+
+        <a href="#cart" class="nav-icon">
+          <i class="bi bi-bag"></i>
+          <span id="cart-count" class="count-badge">0</span>
+        </a>
+
+        <a href="#login" class="nav-icon">
+          <i class="bi bi-person"></i>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</nav>
+
+
+<!-- ================= HOME ================= -->
+<section id="home" class="page active-page">
+
+  <div class="hero">
+    <div class="container">
+      <div class="row align-items-center g-5">
+
+        <div class="col-lg-6">
+          <span class="hero-tag">SMART SHOPPING STARTS HERE</span>
+
+          <h1>
+            Discover Your Style.
+            <span class="text-green">Shop Smarter.</span>
+          </h1>
+
+          <p>
+            Explore a carefully selected collection of fashion,
+            electronics, accessories and home essentials.
+          </p>
+
+          <a href="#shop" class="btn-primary-custom">Explore Products</a>
+          <a href="#categories" class="btn-outline-custom">View Categories</a>
+        </div>
+
+        <div class="col-lg-6">
+          <img
+            src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1100"
+            class="hero-image"
+            alt="Shopping Store">
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- CATEGORIES -->
+  <section class="section-space">
+    <div class="container">
+
+      <div class="section-heading">
+        <h2>Shop By <span class="text-green">Category</span></h2>
+        <p>Explore our popular collections.</p>
+      </div>
+
+      <div class="row g-4" id="home-categories"></div>
+
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS -->
+  <section class="section-space bg-light">
+    <div class="container">
+
+      <div class="section-heading">
+        <h2>Featured <span class="text-green">Products</span></h2>
+        <p>Discover our latest selected products.</p>
+      </div>
+
+      <div class="row g-4" id="featured-products"></div>
+
+      <div class="text-center mt-5">
+        <a href="#shop" class="btn-outline-custom">View All Products</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROMO -->
+  <section class="section-space">
+    <div class="container">
+      <div class="promo-banner">
+        <h2>Make Everyday Shopping Better.</h2>
+        <p>Find something useful, stylish and special at NOVA MART.</p>
+        <a href="#shop" class="btn-lime">Shop Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section class="section-space pt-0">
+    <div class="container">
+      <div class="row g-3">
+
+        <div class="col-6 col-lg-3">
+          <div class="benefit-card">
+            <i class="bi bi-truck"></i>
+            <h5>Fast Delivery</h5>
+            <p>Convenient delivery service.</p>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <div class="benefit-card">
+            <i class="bi bi-shield-check"></i>
+            <h5>Secure Shopping</h5>
+            <p>A simple shopping experience.</p>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <div class="benefit-card">
+            <i class="bi bi-arrow-repeat"></i>
+            <h5>Easy Returns</h5>
+            <p>Customer-friendly support.</p>
+          </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <div class="benefit-card">
+            <i class="bi bi-headset"></i>
+            <h5>Support</h5>
+            <p>We are here to help.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="page">
+
+  <div class="page-banner">
+    <h1>About NOVA MART</h1>
+    <p>A better way to discover everyday products.</p>
+  </div>
+
+  <div class="section-space">
+    <div class="container">
+      <div class="row align-items-center g-5">
+
+        <div class="col-lg-6">
+          <img
+            src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1000"
+            class="about-image"
+            alt="About NOVA MART">
+        </div>
+
+        <div class="col-lg-6">
+          <span class="product-category">WHO WE ARE</span>
+
+          <h2 class="fw-bold mt-3">
+            Welcome to <span class="text-green">NOVA MART</span>
+          </h2>
+
+          <p class="text-muted mt-3">
+            NOVA MART is a multi-category shopping website designed
+            to bring fashion, electronics, accessories and home
+            products together in one convenient place.
+          </p>
+
+          <p class="text-muted">
+            Our goal is to make product discovery simple, clear
+            and enjoyable with a clean shopping experience.
+          </p>
+
+          <a href="#shop" class="btn-primary-custom">Explore Our Shop</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ================= SHOP ================= -->
+<section id="shop" class="page">
+
+  <div class="page-banner">
+    <h1>Explore Our Shop</h1>
+    <p>Browse our latest products and collections.</p>
+  </div>
+
+  <div class="section-space">
+    <div class="container">
+
+      <div class="row g-3 mb-4">
+
+        <div class="col-lg-5">
+          <input
+            type="search"
+            id="product-search"
+            class="form-control"
+            placeholder="Search products...">
+        </div>
+
+        <div class="col-lg-3">
+          <select id="sort-products" class="form-select">
+            <option value="default">Sort: Default</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+            <option value="name">Name: A to Z</option>
+          </select>
+        </div>
+
+      </div>
+
+      <div class="mb-4" id="category-filters"></div>
+
+      <div class="row g-4" id="shop-products"></div>
+
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ================= CATEGORIES ================= -->
+<section id="categories" class="page">
+
+  <div class="page-banner">
+    <h1>Our Categories</h1>
+    <p>Find the right products for your lifestyle.</p>
+  </div>
+
+  <div class="section-space">
+    <div class="container">
+      <div class="row g-4" id="all-categories"></div>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ================= PRODUCT DETAILS ================= -->
+<section id="product-details" class="page">
+
+  <div class="page-banner">
+    <h1>Product Details</h1>
+    <p>Explore product information.</p>
+  </div>
+
+  <div class="section-space">
+    <div class="container" id="product-detail-content"></div>
+  </div>
+
+</section>
+
+
+<!-- ================= WISHLIST ================= -->
+<section id="wishlist" class="page">
+
+  <div class="page-banner">
+    <h1>My Wishlist</h1>
+    <p>Your saved products in one place.</p>
+  </div>
+
+  <div class="section-space">
+    <div class="container">
+      <div class="row g-4" id="wishlist-products"></div>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ================= CART ================= -->
+<section id="cart" class="page">
+
+  <div class="page-banner">
+    <h1>Shopping Cart</h1>
+    <p>Review your selected products.</p>
+  </div>
+
+  <div class="section-space">
+    <div class="container" id="cart-content"></div>
+  </div>
+
+</section>
+
+
+<!-- ================= CHECKOUT ================= -->
+<section id="checkout" class="page">
+
+  <div class="page-banner">
+    <h1>Checkout</h1>
+    <p>Enter your details to complete your order.</p>
+  </div>
+
+  <div class="section-space">
+    <div class="container">
+
+      <form id="checkout-form" class="row g-4">
+
+        <div class="col-lg-7">
+          <div class="content-card">
+
+            <h4 class="fw-bold mb-4">Billing Information</h4>
+
+            <div class="row g-3">
+
+              <div class="col-md-6">
+                <label class="form-label">Full Name</label>
+                <input class="form-control" name="name" required>
+              </div>
+
+              <div class="col-md-6">
+                <label class="form-label">Email Address</label>
+                <input class="form-control" type="email" name="email" required>
+              </div>
+
+              <div class="col-md-6">
+                <label class="form-label">Phone Number</label>
+                <input class="form-control" name="phone" required>
+              </div>
+
+              <div class="col-md-6">
+                <label class="form-label">City</label>
+                <input class="form-control" name="city" required>
+              </div>
+
+              <div class="col-12">
+                <label class="form-label">Complete Address</label>
+                <textarea class="form-control" name="address" rows="3" required></textarea>
+              </div>
+
+              <div class="col-12">
+                <label class="form-label">Payment Method</label>
+                <select class="form-select" name="payment" required>
+                  <option value="Cash on Delivery">Cash on Delivery</option>
+                  <option value="Bank Transfer">Bank Transfer (Demo)</option>
+                </select>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="summary-box" id="checkout-summary"></div>
+        </div>
+
+      </form>
+
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ================= LOGIN ================= -->
+<section id="login" class="page">
+
+  <div class="page-banner">
+    <h1>Welcome Back</h1>
+    <p>Sign in to your NOVA MART account.</p>
+  </div>
+
+  <div class="section-space">
+    <div class="container">
+
+      <div class="content-card login-card mx-auto">
+
+        <h3 class="fw-bold mb-4">Login to Your Account</h3>
+
+        <form id="login-form">
+
+          <div class="mb-3">
+            <label class="form-label">Email Address</label>
+            <input type="email" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Password</label>
+            <input type="password" class="form-control" required minlength="4">
+          </div>
+
+          <button class="btn-primary-custom w-100" type="submit">
+            Login
+          </button>
+
+        </form>
+
+        <p class="small text-muted mt-3">
+          Demo login only. Real authentication requires a backend.
+        </p>
+
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ================= ACCOUNT ================= -->
+<section id="account" class="page">
+
+  <div class="page-banner">
+    <h1>My Account</h1>
+    <p>Your NOVA MART account overview.</p>
+  </div>
+
+  <div class="section-space">
+    <div class="container" id="account-content"></div>
+  </div>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="page">
+
+  <div class="page-banner">
+    <h1>Contact Us</h1>
+    <p>We would love to hear from you.</p>
+  </div>
+
+  <div class="section-space">
+    <div class="container">
+
+      <div class="row g-4">
+
+        <div class="col-lg-5">
+          <div class="content-card h-100">
+            <h4 class="fw-bold mb-4">Get In Touch</h4>
+
+            <p><i class="bi bi-envelope text-green me-2"></i>hello@novamart.example</p>
+            <p><i class="bi bi-telephone text-green me-2"></i>+92 300 0000000</p>
+            <p><i class="bi bi-geo-alt text-green me-2"></i>Pakistan</p>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="content-card">
+
+            <h4 class="fw-bold mb-4">Send a Message</h4>
+
+            <form id="contact-form">
+
+              <div class="row g-3">
+
+                <div class="col-md-6">
+                  <label class="form-label">Your Name</label>
+                  <input class="form-control" name="name" required>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">Email Address</label>
+                  <input class="form-control" type="email" name="email" required>
+                </div>
+
+                <div class="col-12">
+                  <label class="form-label">Subject</label>
+                  <input class="form-control" name="subject" required>
+                </div>
+
+                <div class="col-12">
+                  <label class="form-label">Message</label>
+                  <textarea class="form-control" name="message" rows="5" required></textarea>
+                </div>
+
+                <div class="col-12">
+                  <button class="btn-primary-custom" type="submit">
+                    Send Message
+                  </button>
+                </div>
+
+              </div>
+
+            </form>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ================= ADMIN DASHBOARD ================= -->
+<section id="dashboard" class="page">
+
+  <div class="dashboard-layout">
+
+    <aside class="dashboard-sidebar">
+
+      <a class="brand" href="#home">NOVA<span>MART.</span></a>
+
+      <p class="small text-white-50 px-3">ADMIN PANEL</p>
+
+      <a href="#dashboard" class="active">
+        <i class="bi bi-grid me-2"></i> Overview
+      </a>
+
+      <a href="#dashboard-orders">
+        <i class="bi bi-bag me-2"></i> Orders
+      </a>
+
+      <a href="#dashboard-products">
+        <i class="bi bi-box-seam me-2"></i> Products
+      </a>
+
+      <a href="#home">
+        <i class="bi bi-globe me-2"></i> Back to Website
+      </a>
+
+    </aside>
+
+    <div class="dashboard-main" id="dashboard-content"></div>
+
+  </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+  <div class="container">
+
+    <div class="row g-4">
+
+      <div class="col-lg-4">
+        <a class="brand text-white" href="#home">NOVA<span>MART.</span></a>
+
+        <p class="mt-3">
+          Your everyday shopping destination. Discover useful products
+          across fashion, electronics and home living.
+        </p>
+      </div>
+
+      <div class="col-6 col-lg-2">
+        <h5>Quick Links</h5>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-lg-3">
+        <h5>Customer Care</h5>
+        <ul class="footer-links">
+          <li><a href="#account">My Account</a></li>
+          <li><a href="#wishlist">Wishlist</a></li>
+          <li><a href="#cart">Shopping Cart</a></li>
+          <li><a href="#checkout">Checkout</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3">
+        <h5>Get In Touch</h5>
+        <p>hello@novamart.example</p>
+        <p>+92 300 0000000</p>
+        <p>Pakistan</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 NOVA MART. All Rights Reserved.
+      <a href="#dashboard" class="float-end">Admin Dashboard</a>
+    </div>
+
+  </div>
+
+</footer>
+
+
+<!-- TOAST -->
+<div id="toast" class="toast-message"></div>
+
+
+<!-- SCRIPTS -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
